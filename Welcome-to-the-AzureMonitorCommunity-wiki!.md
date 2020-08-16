@@ -1,4 +1,4 @@
-Welcome to the AzureMonitorCommunity wiki!
+Welcome!
 
 This repo is the place for Azure Monitor users to share queries, workbooks, and alerts. From basic or common, to super advanced scenarios - we have it all.
 
