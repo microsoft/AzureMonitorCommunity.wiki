@@ -6,7 +6,7 @@ This repo is the place for Azure Monitor users to share queries, workbooks, and 
 Every month we'll be posting a short list of new content added, so you can easily catch up.
 
 ### Contributing is awesome
-Anyone can contribute to the repo, you don't need to be a pro. Have a query you find useful? just fork the repo, add content to your fork and shoot us a pull request.
+Anyone can contribute to the repo, you don't need to be a pro. Have a query you find useful? just fork the repo, add content to your fork and shoot us a pull request. See [Contributing](https://github.com/microsoft/AzureMonitorCommunity/blob/master/CONTRIBUTING.md) for more details.
 
 Every month we'll be announcing the contibutor of the month and the top (most visited) examples, right on the repo's front page. It can be you :)
 
