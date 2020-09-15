@@ -3,7 +3,7 @@
 * Application gateways
 * Application Insights
 * Automation accounts
-* Azure Activity logs**
+* Azure Activity logs
 * Azure Database for MariaDB servers
 * Azure Database for MySQL servers
 * Azure Database for PostgreSQL servers
