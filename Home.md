@@ -3,7 +3,8 @@ Welcome to the AzureMonitorCommunity wiki!
 This repo is the place for Azure Monitor users to share queries, workbooks, and alerts. From basic or common, to super advanced scenarios - we have it all.
 
 ### What's new?
-Every month we'll be posting a short list of new content added, so you can easily catch up.
+* SQL server queries - added
+* Azure Monitor autoscale queries - added
 
 ### Contributing is awesome
 Anyone can contribute to the repo, you don't need to be a pro. Have a query you find useful? just fork the repo, add content to your fork and shoot us a pull request. See [Contributing](https://github.com/microsoft/AzureMonitorCommunity/blob/master/CONTRIBUTING.md) for more details.
