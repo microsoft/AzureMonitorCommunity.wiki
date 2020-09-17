@@ -3,6 +3,16 @@ Users ask for contributions for the following services and scenarios:
 * Azure Data Factory v2 (Resource-Specific Diagnostics)
 * Security Center Continuous Export
 * Azure Databricks
+* Azure Data Lake Analytics
+* Azure Data Lake Store Gen1
+* Azure Machine Learning (AML) Workspace
+* Databricks Workspace
+* Synapse Analytics Workspace
+* Function Apps
+* Public IP Address
+* VNET
+* Network Adapter
+* Network Security Group (NSG)
 
 * a query that identifies sequences (sequence_detect doesn't provide the desired results). For example:
 
