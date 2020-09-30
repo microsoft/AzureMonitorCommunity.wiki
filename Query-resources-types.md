@@ -33,6 +33,7 @@
 * Traffic Manager profiles
 * Virtual machines
 * Virtual machine scale sets
+* Virtual Network Gateways
 * Windows Virtual Desktop - Application groups
 * Windows Virtual Desktop - Host pools
 * Windows Virtual Desktop - Workspaces
