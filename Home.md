@@ -3,6 +3,22 @@ Welcome to the AzureMonitorCommunity wiki!
 This repo is the place for Azure Monitor users to share queries, workbooks, and alerts. From basic or common, to super advanced scenarios - we have it all.
 
 ### What's new?
+Example queries created for:
+* Azure AD Domain Services
+* Azure Digital Twins (preview)
+* Bot Services
+* Communication Services
+* Container registries
+* Data factories
+* Event Grid Domains & Topics
+* HDInsights Clusters
+* Log Analytics workspaces queries
+* Network Watcher - connection monitor queries
+* Virtual Nework Gateways
+
+Also, queries added for AppServices
+
+Previous update:
 * SQL server queries - added
 * Azure Monitor autoscale queries - added
 
