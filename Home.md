@@ -15,6 +15,7 @@ Example queries created for Azure Services:
 * Log Analytics workspaces queries
 * Network Watcher - connection monitor queries
 * Virtual Nework Gateways
+
 And Solutions queries for:
 * AD Assessment
 * Change Tracking
