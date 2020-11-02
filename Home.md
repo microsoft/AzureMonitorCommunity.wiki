@@ -14,7 +14,7 @@ Example queries created for Azure Services:
 * HDInsights Clusters
 * Log Analytics workspaces queries
 * Network Watcher - connection monitor queries
-* Virtual Nework Gateways
+* Virtual Network Gateways
 
 And Solutions queries for:
 * AD Assessment
