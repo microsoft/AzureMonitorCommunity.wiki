@@ -3,6 +3,13 @@ Welcome to the AzureMonitorCommunity wiki!
 This repo is the place for Azure Monitor users to share queries, workbooks, and alerts. From basic or common, to super advanced scenarios - we have it all.
 
 ### What's new?
+Major workbooks were added recently, such as:
+* [AntiMalware Assessment](https://github.com/microsoft/AzureMonitorCommunity/blob/17fff190f3ed350c25682c5d626a68cfb958f436/Azure%20Services/Azure%20Monitor/Workbooks/Antimalware%20Assessment.json) (by [Bruno Gabrielli](https://github.com/Brunoga-MS))
+* [Log Analytics Gateway](https://github.com/microsoft/AzureMonitorCommunity/blob/17fff190f3ed350c25682c5d626a68cfb958f436/Azure%20Services/Azure%20Monitor/Workbooks/LOG%20ANALITYCS%20GATEWAY.json) (by [Bruno Gabrielli](https://github.com/Brunoga-MS))
+* [Azure Inventory - based on Azure Resource Graph](https://github.com/microsoft/AzureMonitorCommunity/tree/master/Azure%20Services/Azure%20Resource%20Graph/Workbooks) (by [Billy York](https://github.com/scautomation))
+
+Additionally, [workbook templates](https://github.com/microsoft/AzureMonitorCommunity/tree/master/Scenarios/How%20to%20add%20a%20Workbook%20using%20Templates) were added (by [Clive Watson](https://github.com/CliveW-MSFT)), and are very useful to get started with workbooks.
+
 Example queries created for Azure Services:
 * Azure AD Domain Services
 * Azure Digital Twins (preview)
